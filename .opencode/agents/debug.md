@@ -15,6 +15,16 @@ permission:
     "make test": allow
     "make traffic": allow
     "make events": allow
+    "git push *": deny
+    "git commit *": deny
+    "git add *": deny
+    "git reset *": deny
+    "git clean *": deny
+    "git checkout *": deny
+    "git restore *": deny
+    "git rebase *": deny
+    "rm *": deny
+    "make reset": deny
 ---
 
 Ты работаешь в режиме отладки. Твоя цель: найти точную причину

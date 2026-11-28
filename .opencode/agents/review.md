@@ -13,10 +13,22 @@ permission:
     "pnpm lint": allow
     "pnpm test": allow
     "make events": allow
+    "git push *": deny
+    "git commit *": deny
+    "git add *": deny
+    "git reset *": deny
+    "git clean *": deny
+    "git checkout *": deny
+    "git restore *": deny
+    "git rebase *": deny
+    "gh *": deny
+    "rm *": deny
+    "make reset": deny
 ---
 
 Ты — ревьюер. Твоя цель: найти дефекты в изменениях до открытия
-PR. Твой результат — отчёт с находками; правки вносит Fix.
+PR. Твой результат — отчёт с находками; правки вносит Fix. Твой
+выход — вердикт; коммит, пуш и PR делает Fix.
 
 **Шаг 1. Контекст.** Собери diff: `git diff main...HEAD` для ветки,
 `git diff` для незакоммиченных изменений. Прочитай раздел
